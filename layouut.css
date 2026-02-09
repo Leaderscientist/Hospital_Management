@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    background-color: aliceblue;
+    box-sizing: border-box;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+.main-container{
+  display: flex;
+  flex-direction: row;  /* <---- horizontal alignment */
+   justify-content: flex-start;  /* distribute space between them */
+  align-items: center;  /* align top edges */
+  flex-wrap: wrap; /* allow wrapping to new lines if needed */
+  gap: 2rem; /* add spacing between sections */
+  padding: 20px; 
+}
+.sidebar{
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* 👈 magic line */
+  padding: 10px 20px;
+  background: #f5fbff;
+  
+}
+.sidebar1{
+    display: flex;
+    
+}
+.sidebar2{
+    display: flex;
+    gap: 15px;
+}
+.sidebar2 a{
+    text-decoration: none;
+    color: #000;
+}
+.table{
+    width: 80%;
+    table-layout: auto;
+    font-size: 12px;
+}
+.table td,
+.table th {
+  padding: 4px 6px;  /* reduces cell height & width */
+}
+.d-title{
+    font-weight: 500;
+    font-size: x-large;
+    text-align: center;
+    background-color: #000;
+    color: #f5fbff;
+    margin-bottom: 100px;
+}
+.psidebar2 a{
+    text-decoration: none;
+    color: #000;
+}
+.prbutton{
+    float: right;
+    
+}
